@@ -55,7 +55,7 @@ No external LLM API is required for the local model integration.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/HamnaKhalid-Codes/Agentic-AI-Travel-Planner.git
 cd agentic-chat-web
 ```
 
