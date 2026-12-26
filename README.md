@@ -10,6 +10,7 @@ An AI-powered travel planning application built using React, FastAPI, LangGraph,
 - React-based interactive frontend.
 - FastAPI backend.
 - LangGraph agent integration.
+- Live travel information using Tavily   Search API.
 - User registration and login.
 - Conversation and message management.
 - Local LLM integration using Ollama.
@@ -24,6 +25,7 @@ An AI-powered travel planning application built using React, FastAPI, LangGraph,
 - LangGraph
 - LangChain
 - Ollama
+-  Tavily API
 - Qwen 2.5 (1.5B)
 
 ## Project Structure
@@ -92,15 +94,15 @@ Pull the model:
 ollama pull qwen2.5:1.5b
 ```
 
-## Future Improvements
+##.## Future Improvements
 
-- Real flight-data API integration.
+- Direct flight booking API integration.
 - Hotel booking integration.
 - Advanced itinerary generation.
 - Improved AI agent reasoning.
 - Maps and travel recommendations.
 
-**Note:** Flight information is not currently connected to a live flight-data provider.
+**Note:** Live travel information is currently fetched using Tavily Search API. Direct flight booking is planned as a future improvement.
 
 ## Author
 
