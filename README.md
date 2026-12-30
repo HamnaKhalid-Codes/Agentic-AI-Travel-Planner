@@ -92,17 +92,19 @@ No external LLM API is required for the local model integration. Tavily Search r
 
 ### AI Travel Chat
 
-![Roamly Chat Interface 1](images/chat2.png)
+![Roamly Chat Interface 1](images/chat1.PNG)
 
-![Roamly Chat Interface 2](images/chat1.png)
+![Roamly Chat Interface 2](images/chat2.png)
 
 ### Generated Travel Plans
 
-![Roamly Travel Plan 1](images/travel.png)
+![Roamly Travel Plan 1](images/travel.PNG)
 
-![Roamly Travel Plan 2](images/travel3.png)
+![Roamly Travel Plan 2](images/travel3.PNG)
 
-![Roamly Travel Plan 3](images/travel4.png)
+![Roamly Travel Plan 3](images/travel4.PNG)
+
+![Roamly Travel Plan 4](images/travel5.PNG)
 ## 7. Getting Started
 
 ### Prerequisites
