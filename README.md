@@ -92,9 +92,9 @@ No external LLM API is required for the local model integration. Tavily Search r
 
 ### AI Travel Chat
 
-![Roamly Chat Interface 1](images/chat1.png)
+![Roamly Chat Interface 1](images/chat2.png)
 
-![Roamly Chat Interface 2](images/chat2.png)
+![Roamly Chat Interface 2](images/chat1.png)
 
 ### Generated Travel Plans
 
@@ -103,9 +103,6 @@ No external LLM API is required for the local model integration. Tavily Search r
 ![Roamly Travel Plan 2](images/travel3.png)
 
 ![Roamly Travel Plan 3](images/travel4.png)
-
-![Roamly Travel Plan 4](images/travel5.png)
-
 ## 7. Getting Started
 
 ### Prerequisites
@@ -119,7 +116,7 @@ No external LLM API is required for the local model integration. Tavily Search r
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/HamnaKhalid-Codes/Agentic-AI-Travel-Planner.git
 cd Agentic-AI-Travel-Planner
 ```
 
